@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://globalmenagerie.app/sitemap.xml
